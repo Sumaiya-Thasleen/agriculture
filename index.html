@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>agriculture</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+
+        <div class="container">
+
+            <a class="navbar-brand text-success" href="#">🌱 Agriculture Products 🚜</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <a href="index.html" class="btn btn-primary">Home</a>
+                <!-- search box -->
+                <div class="mx-auto search-box">
+
+                    <div class="input-group">
+
+                        <span class="input-group-text">🔍</span>
+
+                        <input type="text" class="form-control" placeholder="Search products...">
+
+                    </div>
+
+                </div>
+
+                <div class="d-flex gap-3 align-items-center">
+
+                    <a href="files/wishlist.html" class="btn btn-outline-danger position-relative">
+
+
+
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            <span id="wishCount">0</span>
+                        </span>
+                        ❤️
+                    </a>
+
+                    <a href="files/cart.html" class="btn btn-outline-success position-relative">
+
+                        🛒
+
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
+                            <span id="cartCount">0</span>
+                        </span>
+
+                    </a>
+
+                    <a href="files/checkout.html" class="btn btn-warning">✔ </a>
+
+                    <a href="files/login.html" class="btn btn-primary">👤</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+    <!-- banner section -->
+    <div class="banner">
+        <img src="images/pic.jpg" class="img-fluid" alt="...">
+        <div class="banner-text">
+
+            <h1>🌾 Welcome to Agri Store</h1>
+
+            <p>Fresh Agriculture Products for Farmers</p>
+
+        </div>
+    </div>
+    <!-- products -->
+    <div class="container mt-5">
+
+        <h2 class="text-center mb-4">Agriculture Products</h2>
+
+        <div class="row g-4" id="productList">
+
+            <!-- PRODUCT 1 -->
+
+            <div class="col-md-3">
+
+                <div class="card product-card">
+
+                    <span class="wishlist">♡</span>
+
+                    <img src="images/pic1.webp" class="card-img-top">
+
+                    <div class="card-body text-center">
+
+                        <h6>Organic Fertilizer</h6>
+
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+
+                        <p class="price">₹499</p>
+
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 2 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic2.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Garden Shovel</h6>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p class="price">₹299</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 3 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic3.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Water Spray Pump</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹899</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 4 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic4.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Seed Pack</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹199</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 5 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic5.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Plant Growth Booster</h6>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p class="price">₹399</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 6 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic6.webp" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Organic Compost</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹349</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 7 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic7.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Soil Tester</h6>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p class="price">₹799</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 8 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic8.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Plant Pot</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹149</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 9 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic9.webp" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Drip Irrigation Kit</h6>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p class="price">₹1299</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 10 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic10.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Hand Cultivator</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹259</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 11 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic11.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Garden Gloves</h6>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p class="price">₹199</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 12 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic12.webp" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Pruning Shears</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹349</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 13 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic13.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Seed Starter Tray</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹249</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 14 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic14.webp" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Plant Labels</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹99</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 15 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic15.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Neem Oil</h6>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p class="price">₹229</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 16 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic16.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Sprinkler Set</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹699</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 17 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic17.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Garden Hose</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹799</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 18 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic18.webp" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Plant Food</h6>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p class="price">₹299</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 19 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic19.webp" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Garden Trowel</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹189</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 20 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic20.png" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Bio Fertilizer</h6>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p class="price">₹399</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 21 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic21.webp" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Organic Pesticide</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹459</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 22 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic22.webp" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Garden Rake</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹349</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 23 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic23.webp" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Watering Can</h6>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p class="price">₹399</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 24 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic24.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Garden Fork</h6>
+                        <div class="rating">⭐⭐⭐⭐☆</div>
+                        <p class="price">₹299</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 25 -->
+
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <span class="wishlist">♡</span>
+                    <img src="images/pic25.webp" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h6>Plant Spray Bottle</h6>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p class="price">₹159</p>
+                        <button class="btn btn-success w-100 addCart">Add to Cart</button>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- pagination -->
+
+
+    <nav class="mt-5">
+        <ul class="pagination justify-content-center" id="pagination"></ul>
+    </nav>
+    <!-- javascript -->
+
+    <script src="javascript/index.js"></script>
+    <script src="javascript/cart.js"></script>
+
+
+    <script src="javascript/wishlist.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
